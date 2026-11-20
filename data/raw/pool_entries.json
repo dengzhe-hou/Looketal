@@ -8237,5 +8237,19 @@
   "slug": "alphaxiv-2026-continuous-lm-survey",
   "existing": false,
   "suggested": true
+ },
+ {
+  "url": "https://lichenlillc.github.io/SO-Arena/",
+  "kind": "project",
+  "title": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models",
+  "venue": "arXiv 2026 (preprint)",
+  "year": 2026,
+  "person": "Lichen Li",
+  "field": "System One model benchmark",
+  "arxiv_id": "2611.15777",
+  "selection_reason": "suggested by the maintainer on 2026-11-20; arXiv preprint 2611.15777 posted on 2026-11-11 with no venue, so outside the venue rules; added directly as a maintainer-suggested entry",
+  "slug": "arxiv-2026-so-arena",
+  "existing": false,
+  "suggested": true
  }
 ]

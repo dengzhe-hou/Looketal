@@ -14726,6 +14726,90 @@
   "tall": true
  },
  {
+  "slug": "arxiv-2026-so-arena",
+  "kind": "project",
+  "title": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models",
+  "style_name": "SO-Arena Results Board",
+  "url": "https://lichenlillc.github.io/SO-Arena/",
+  "venue": "arXiv 2026 (preprint)",
+  "conf": "arXiv",
+  "year": 2026,
+  "person": "Lichen Li",
+  "field": "System One model benchmark",
+  "mood": "A race-day results board in a quiet newsroom, with an ink serif headline carrying one wine and one blue italic word, a top-six results card pinned beside it, and a two-tone ring that spells out the arena's full name when you come near.",
+  "theme": "light",
+  "template": "Custom (hand-written site.css with CSS custom properties; app.js renders the board, charts and leaderboard from data.js as inline SVG and HTML)",
+  "template_group": "Custom",
+  "fonts": [
+   "Instrument Serif",
+   "Inter",
+   "JetBrains Mono"
+  ],
+  "palette": [
+   {
+    "name": "Paper",
+    "hex": "#ffffff",
+    "role": "page, nav bar, board, panels, tables, drawer"
+   },
+   {
+    "name": "Ink",
+    "hex": "#0f1216",
+    "role": "title, section headings, body text, dark button, wordmark letters"
+   },
+   {
+    "name": "Muted",
+    "hex": "#5d646c",
+    "role": "nav anchors, mono kickers, meta lines, legends, notes"
+   },
+   {
+    "name": "Line",
+    "hex": "#e7e6e0",
+    "role": "hairline borders of the board, panels and tables, key-result rules"
+   },
+   {
+    "name": "Soft",
+    "hex": "#f7f7f4",
+    "role": "board footer, hover fills, demo strip, score box, BibTeX box"
+   },
+   {
+    "name": "Capability",
+    "hex": "#a83a52",
+    "role": "'capability' italics, score bars in the board, table and mini charts"
+   },
+   {
+    "name": "Reliability",
+    "hex": "#2c6aa8",
+    "role": "'reliability' italics, reliability bars and ranking, focus ring, link hover"
+   },
+   {
+    "name": "System Two",
+    "hex": "#b0652d",
+    "role": "GPT-6 Luna reference tick, reference bars and diamonds"
+   }
+  ],
+  "modules": [
+   "BibTeX",
+   "Code",
+   "Demo",
+   "Results table"
+  ],
+  "layout": "One 1200px column with a centred wordmark over a two-column hero (serif title block left, top-models board right) and a ruled row of four key-result tiles, then seven numbered sections of hairline panels (paired charts, full-width leaderboard, robot demo and ranking, domain-gap chart, benchmark table and formula, code cards, BibTeX) separated only by 104px of white.",
+  "rendered_check": true,
+  "issues": "A hidden 463px domain menu (.dock, absolutely positioned after the footer with visibility hidden but display flex) adds 459px of empty scroll below the footer at every width (scrollHeight 9,290 vs content end 8,831 at 1440). Chart tick labels in #737a81 at 11px reach 4.35:1 on white, and the 12.5px #b0652d 'GPT-6 Luna 79.68' label reaches 4.12:1 on #f7f7f4.",
+  "selection": {
+   "pool": "suggestion",
+   "rank": null,
+   "why": "Added on the maintainer's suggestion rather than through the design rounds. The page is for an arXiv preprint with no venue, so it sits outside the venue rules and was not judged in the rounds. It replaces the usual teaser with a top-six results card beside a narrow Instrument Serif title whose two italic words set the page's wine-for-capability and blue-for-reliability code, and its wordmark unfolds from 'SO-Arena' into 'System One-Arena' as the pointer nears the ring."
+  },
+  "specimen": [
+   "#ffffff",
+   "#0f1216",
+   "#0f1216"
+  ],
+  "shot": true,
+  "tall": true
+ },
+ {
   "slug": "readme-adobe-research-obj-and-mat-selection",
   "kind": "readme",
   "title": "adobe-research/obj-and-mat-selection",
@@ -15400,6 +15484,89 @@
    "#007ec6",
    "#222222",
    "#555555"
+  ],
+  "shot": true,
+  "tall": true
+ },
+ {
+  "slug": "readme-holdrain-so-arena",
+  "kind": "readme",
+  "title": "holdrain/SO-Arena",
+  "style_name": "SO-Arena",
+  "url": "https://github.com/holdrain/SO-Arena",
+  "venue": "arXiv 2026 (preprint)",
+  "conf": "",
+  "year": 2026,
+  "person": "Lichen Li",
+  "field": "System One model benchmark",
+  "mood": "A benchmark's exhibition catalogue, with a centred title plate, three muted block-letter tags and a bold line of counts, then a run of full-width pastel plates that carry the argument while the code and the fine print wait at the back.",
+  "theme": "light",
+  "template": "Centred div with # name, ### paper title and a bold dot-joined author line, three for-the-badge buttons (Project Website #60877f, Hugging Face Dataset #c08a4a, arXiv #b31b1b), a bold four-count stat line and a dot-separated anchor line, then an uncaptioned full-width four-panel highlights infographic",
+  "template_group": "README",
+  "fonts": [
+   "GitHub system stack"
+  ],
+  "palette": [
+   {
+    "name": "Project sage",
+    "hex": "#60877f",
+    "role": "PROJECT WEBSITE badge message"
+   },
+   {
+    "name": "Dataset ochre",
+    "hex": "#c08a4a",
+    "role": "HUGGING FACE DATASET badge message"
+   },
+   {
+    "name": "arXiv red",
+    "hex": "#b31b1b",
+    "role": "arXiv badge message"
+   },
+   {
+    "name": "Label grey",
+    "hex": "#555555",
+    "role": "shields.io badge labels"
+   },
+   {
+    "name": "Hugging Face yellow",
+    "hex": "#ffd21e",
+    "role": "Hugging Face logo in the dataset badge"
+   },
+   {
+    "name": "Link blue",
+    "hex": "#0969da",
+    "role": "GitHub anchor line, footer links and the Note alert bar"
+   },
+   {
+    "name": "Panel teal",
+    "hex": "#61847a",
+    "role": "panel tab in the highlights and framework figures"
+   },
+   {
+    "name": "Figure white",
+    "hex": "#ffffff",
+    "role": "figure backgrounds and badge text"
+   }
+  ],
+  "modules": [
+   "BibTeX",
+   "Code",
+   "Dataset",
+   "Badges",
+   "Install"
+  ],
+  "layout": "A centred title, badge and stat block with an anchor line ends in a full-width four-panel infographic, then six plain h2 sections where Overview and Benchmark are bold-led prose with a Note alert, Results is two captioned full-width figures with two more folded into details, and Quick start, source terms with a canary blockquote, a bibtex block and a centred two-link footer close the page.",
+  "rendered_check": true,
+  "issues": "Two scatter labels read 'SII-4B + fla' where the reliability figure says 'SII-4B'. The anchor line omits Reproducibility and source terms. The folded framework figure has no caption. The six figures weigh about 3.3 MB, including a 3728px, 1.13 MB JPEG for an 856px slot.",
+  "selection": {
+   "pool": "suggestion",
+   "rank": null,
+   "why": "Added on the maintainer's suggestion together with the paper's project page, rather than through the design rounds. It is a benchmark README led by figures, with three block-letter badges in muted sage, ochre and red and a bold line of counts in the header, then results shown as full-width figure plates, including a leaderboard drawn as an underwater canyon where depth is score."
+  },
+  "specimen": [
+   "#ffffff",
+   "#0969da",
+   "#60877f"
   ],
   "shot": true,
   "tall": true
