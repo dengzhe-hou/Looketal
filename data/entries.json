@@ -14726,6 +14726,88 @@
   "tall": true
  },
  {
+  "slug": "arxiv-2026-mental-world-modeling",
+  "kind": "project",
+  "title": "Mental World Modeling",
+  "style_name": "Mental World City Stage",
+  "url": "https://mental-world.github.io/",
+  "venue": "arXiv 2026 (preprint)",
+  "conf": "arXiv",
+  "year": 2026,
+  "person": "Hao Fei",
+  "field": "mental world models",
+  "mood": "An observer's balcony over a model city, with one bold serif sentence floating in a cream sky, a looping terracotta-and-white miniature town lit by three amber beacons, and numbered chapters on ivory paper that each end in a gold italic phrase.",
+  "theme": "light",
+  "template": "Custom (hand-written index.html and one style.css built on CSS custom properties; ES modules hero.js, mwm.js, taxonomy.js, pipeline.js and charts.js draw the hero stage, Figure 1 strip, taxonomy, pipeline, charts and table)",
+  "template_group": "Custom",
+  "fonts": [
+   "Fraunces",
+   "Inter",
+   "JetBrains Mono"
+  ],
+  "palette": [
+   {
+    "name": "Paper",
+    "hex": "#FBF8F2",
+    "role": "page body and section backdrops under a multiply paper grain"
+   },
+   {
+    "name": "Hero Sky",
+    "hex": "#EDE2D4",
+    "role": "sky band and film background behind the statement"
+   },
+   {
+    "name": "White",
+    "hex": "#FFFDF9",
+    "role": "chart and table blocks, taxonomy columns, pipeline panel, application cards, BibTeX box"
+   },
+   {
+    "name": "Ink",
+    "hex": "#191C24",
+    "role": "hero line, section titles, body text, average line in charts"
+   },
+   {
+    "name": "Ink 3",
+    "hex": "#6B7386",
+    "role": "hero sub-line, mono kickers, panel subtitles, affiliations"
+   },
+   {
+    "name": "Gold Ink",
+    "hex": "#8A6414",
+    "role": "wordmark, cue line, kicker numerals, italic title phrases, finding numbers"
+   },
+   {
+    "name": "Gold",
+    "hex": "#C0912F",
+    "role": "cue dot, link underline, human-reference line, finding top bar"
+   },
+   {
+    "name": "Physical Blue",
+    "hex": "#2F6DAE",
+    "role": "physical channel in charts, dots and panes"
+   }
+  ],
+  "modules": [
+   "BibTeX",
+   "Results table"
+  ],
+  "layout": "A full-bleed stage (156px cream sky band with a centred serif statement, a 1440×810 looping city film with three beacons, a cloud corner) followed by seven numbered sections on ivory in four widths (1123px premise film, 1080px framework strip, 1180px columns for state, reach and cite, 1376px wide columns for pipeline and results), separated by 288–329px of empty paper, with authors and logos only at the end of a 12,350px page at 1440.",
+  "rendered_check": true,
+  "issues": "The hero film city.mp4 is 34.3 MiB of HEVC (hvc1) at 3840×2160 for a 10s loop with no poster and no second source; headless Chrome never plays it and shows a first screen that is 98% #EDE2D4 with three beacons on nothing. Further weight: motivation.mp4 11.6 MiB, nine event clips 12.1 MiB on click, cloud PNGs 2.3 MiB, fig1-teaser.jpg 4.4 MiB. Authors and the Oxford and NUS logos first appear at y=12,106 of 12,350 at 1440. While scrolling at 1,000px/s, the scroll reveal left empty bands of up to 568px of a 900px viewport. #98A0B0 labels at 9.5–10.5px reach 2.48:1 on #FBF8F2, and the #6B7386 hero sub-line 3.72:1 on #EDE2D4.",
+  "selection": {
+   "pool": "suggestion",
+   "rank": null,
+   "why": "Added on the maintainer's suggestion rather than through the design rounds. The page is for an arXiv preprint with no venue, so it sits outside the venue rules and was not judged in the rounds. Its first screen is a playable diorama, a looping miniature city where clicking one of three amber beacons raises an observer from the clouds and opens the event's clip beside a physical-versus-mental world-state panel, and the paper then follows as numbered Fraunces chapters with gold italics on ivory, keeping physical blue and mental violet fixed across every chart."
+  },
+  "specimen": [
+   "#FBF8F2",
+   "#191C24",
+   "#C0912F"
+  ],
+  "shot": true,
+  "tall": true
+ },
+ {
   "slug": "arxiv-2026-so-arena",
   "kind": "project",
   "title": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models",

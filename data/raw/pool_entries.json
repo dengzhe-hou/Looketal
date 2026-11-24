@@ -8251,5 +8251,19 @@
   "slug": "arxiv-2026-so-arena",
   "existing": false,
   "suggested": true
+ },
+ {
+  "url": "https://mental-world.github.io/",
+  "kind": "project",
+  "title": "Mental World Modeling",
+  "venue": "arXiv 2026 (preprint)",
+  "year": 2026,
+  "person": "Hao Fei",
+  "field": "mental world models",
+  "arxiv_id": "2607.27201",
+  "selection_reason": "suggested by the maintainer on 2026-11-25; arXiv preprint 2607.27201 posted in July 2026 with no venue, so outside the venue rules; added directly as a maintainer-suggested entry",
+  "slug": "arxiv-2026-mental-world-modeling",
+  "existing": false,
+  "suggested": true
  }
 ]
