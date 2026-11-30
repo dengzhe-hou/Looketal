@@ -8265,5 +8265,19 @@
   "slug": "arxiv-2026-mental-world-modeling",
   "existing": false,
   "suggested": true
+ },
+ {
+  "url": "https://xyangzhou.github.io/WorldLeague/",
+  "kind": "project",
+  "title": "WorldLeague: Benchmarking Physical Agency",
+  "venue": "arXiv 2026 (preprint)",
+  "year": 2026,
+  "person": "Xinyang Zhou",
+  "field": "embodied AI benchmark",
+  "arxiv_id": "2611.30989",
+  "selection_reason": "suggested by the maintainer on 2026-11-30; arXiv preprint 2611.30989 posted on 2026-11-23 with no venue, so outside the venue rules; added directly as a maintainer-suggested entry",
+  "slug": "arxiv-2026-worldleague",
+  "existing": false,
+  "suggested": true
  }
 ]

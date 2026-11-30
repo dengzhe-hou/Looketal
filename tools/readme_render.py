@@ -21,6 +21,9 @@ body {{ margin: 0; background: #ffffff; }}
   padding: 8px 16px; border-bottom: 1px solid #d1d9e0; }}
 .markdown-body {{ padding: 32px; }}
 .markdown-body .anchor {{ display: none; }}  /* github.com shows heading links only on hover */
+/* Primer utility classes GitHub puts on attached videos; without them a video overflows its table cell */
+.width-fit {{ max-width: 100% !important; }} .d-block {{ display: block !important; }}
+.details-reset summary {{ list-style: none; cursor: pointer; }} .details-reset summary::-webkit-details-marker {{ display: none; }}
 </style><title>{repo}</title></head><body><div class="frame"><div class="bar">{path}</div>{html}</div></body></html>"""
 
 

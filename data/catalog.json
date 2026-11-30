@@ -4429,6 +4429,97 @@
   }
  },
  {
+  "slug": "arxiv-2026-worldleague",
+  "url": "https://xyangzhou.github.io/WorldLeague/",
+  "kind": "project",
+  "title": "WorldLeague: Benchmarking Physical Agency",
+  "venue": "arXiv 2026 (preprint)",
+  "year": 2026,
+  "person": "Xinyang Zhou",
+  "field": "embodied AI benchmark",
+  "mood": "A league table printed on old gold paper, with a black serif title whose O is a three-colour club badge and whose L holds a small robot, a five-row standings card pinned beside the headline, and the same match day replayed under floodlights when the house lights go down.",
+  "theme": "both",
+  "template": "Adapted from the SO-Arena project page (same lab), as the footer says; hand-written static site with index.html, site.css on custom properties with a second black-gold token set, site.js, self-hosted fonts and SVG wordmark files",
+  "fonts": [
+   "Instrument Serif",
+   "Inter",
+   "JetBrains Mono"
+  ],
+  "palette": [
+   {
+    "name": "Page",
+    "hex": "#fdfcf9",
+    "role": "page background (dark #090a0b)"
+   },
+   {
+    "name": "Hero gold",
+    "hex": "#ead6a2",
+    "role": "top stop of the 165° hero gradient that fades to the page color"
+   },
+   {
+    "name": "Surface",
+    "hex": "#ffffff",
+    "role": "board, table, cards, code panels, white buttons (dark #111214)"
+   },
+   {
+    "name": "Ink",
+    "hex": "#242525",
+    "role": "text, title, headings (dark #f3f1e9)"
+   },
+   {
+    "name": "Muted",
+    "hex": "#5d5e59",
+    "role": "nav anchors, leads, plot labels, footer (dark #bdbbb2)"
+   },
+   {
+    "name": "Line",
+    "hex": "#deddd6",
+    "role": "1px hairlines on every panel and control (dark #30302e)"
+   },
+   {
+    "name": "Gold",
+    "hex": "#795a17",
+    "role": "the single accent: title italics, links, eyebrows, primary button, sorted column, finding numbers (dark #e4c177)"
+   },
+   {
+    "name": "Bright gold",
+    "hex": "#b38a35",
+    "role": "score gauges and the scoring-box rule (dark #cba14f)"
+   },
+   {
+    "name": "Track blue",
+    "hex": "#1669a5",
+    "role": "WorldSeek dot, paired with #00856c WorldShape and #b61739 WorldShift"
+   }
+  ],
+  "modules": [
+   "sticky transparent navbar with theme switch",
+   "animated SVG wordmark",
+   "serif title with three track links",
+   "authors and affiliation",
+   "link buttons",
+   "leading-systems card",
+   "demo video with poster",
+   "finding tiles with mini plots",
+   "grouped sortable leaderboard",
+   "track cards",
+   "task figure and scoring note",
+   "harness diagram",
+   "code panels",
+   "bibtex",
+   "footer"
+  ],
+  "layout": "A 1344px column where a 1,619.5px gold-gradient hero holds a centred 624px wordmark, a title-and-board row split 1.12 to 0.88, a centred 896px video and a four-tile findings row, followed by five plain sections spaced 93.6px apart, ending at 6,033px at 1440.",
+  "rendered_check": true,
+  "md_path": "content/designs/arxiv-2026-worldleague.md",
+  "issues": "In the black-gold theme the hero gradient ends on #151410 at y=1619.5 above the #090a0b page, which leaves a visible step. At 768 the stacked board is 677.5px wide in a 721.9px column, 44.4px short. overflow-wrap: anywhere splits the Hugging Face URL mid-word in the first code panel at 1440. Scatter ticks are 9.92px and QA values 10.56px at 1440. At 375 the leaderboard name column is 85.3px, so names wrap and rows grow from 61px to as much as 88.8px.",
+  "selection": {
+   "pool": "suggestion",
+   "rank": null,
+   "why": "Added on the maintainer's suggestion rather than through the design rounds. The page is for an arXiv preprint with no venue, so it sits outside the venue rules and was not judged in the rounds. It adapts the SO-Arena page from the same lab, keeping its font trio, ring-O wordmark, title-and-results-card hero and leaderboard scaffolding, and recasts them in a single gold accent on a straw-gold hero gradient, with a wordmark that unfolds from an emblem on load, standings grouped by VLM, VLA and WAM, and a full black-gold dark theme that SO-Arena lacks."
+  }
+ },
+ {
   "slug": "iclr-2026-pa3ff",
   "url": "https://pa3ff.github.io/",
   "kind": "project",
@@ -13779,6 +13870,82 @@
    "pool": "suggestion",
    "rank": null,
    "why": "Added on the maintainer's suggestion together with the paper's project page, rather than through the design rounds. It is a benchmark README led by figures, with three block-letter badges in muted sage, ochre and red and a bold line of counts in the header, then results shown as full-width figure plates, including a leaderboard drawn as an underwater canyon where depth is score."
+  }
+ },
+ {
+  "slug": "readme-xyangzhou-worldleague",
+  "url": "https://github.com/xyangzhou/WorldLeague",
+  "kind": "readme",
+  "title": "xyangzhou/WorldLeague",
+  "venue": "arXiv 2026 (preprint)",
+  "year": 2026,
+  "person": "Xinyang Zhou",
+  "field": "embodied AI benchmark",
+  "mood": "A league's opening ceremony, with a gilded wordmark, a strip of five small pennants and a framed reel of robots at work, then an emoji-signposted programme of tables, numbered drills and four white plates between ruled lines.",
+  "theme": "light",
+  "template": "Centred div with a wordmark-image h1 at 45% (385×71) and a <sub> subtitle inside it, five flat 20px badges (License MIT #4e94ce, arXiv #b31b1b, WorldHarness #28736d, Leaderboard #6f42c1, HuggingFace Dataset #ffb000) and a bold one-sentence tagline, then a user-attachments demo video framed in a one-cell <td width=\"698\"> table (669×377) and a three-line blockquote name card with mailto authors and the lab",
+  "fonts": [
+   "GitHub system stack"
+  ],
+  "palette": [
+   {
+    "name": "arXiv red",
+    "hex": "#b31b1b",
+    "role": "arXiv badge message"
+   },
+   {
+    "name": "Harness teal",
+    "hex": "#28736d",
+    "role": "WorldHarness badge message"
+   },
+   {
+    "name": "Leaderboard purple",
+    "hex": "#6f42c1",
+    "role": "Leaderboard badge message"
+   },
+   {
+    "name": "Dataset amber",
+    "hex": "#ffb000",
+    "role": "HuggingFace Dataset badge message"
+   },
+   {
+    "name": "Label grey",
+    "hex": "#555555",
+    "role": "shields.io badge labels"
+   },
+   {
+    "name": "Wordmark gold",
+    "hex": "#cda027",
+    "role": "the L in the wordmark and emblem"
+   },
+   {
+    "name": "Link blue",
+    "hex": "#0969da",
+    "role": "GitHub links, the contents list and author mailto links"
+   },
+   {
+    "name": "Figure white",
+    "hex": "#ffffff",
+    "role": "wordmark and figure backgrounds and badge text"
+   }
+  ],
+  "modules": [
+   "Badges",
+   "Teaser video",
+   "News",
+   "Install",
+   "Dataset",
+   "Code",
+   "BibTeX"
+  ],
+  "layout": "A centred wordmark, badge and tagline block gives way to a framed demo video and a quoted name card, then fifteen emoji h2 sections each with an explicit anchor and a rule between them: Updates, Highlights with a figure, a contents list, prose sections with three centred italic-captioned figures, a track table, an interface table, eight bash blocks with h3 numbered steps under Evaluation, and a bibtex block with no footer.",
+  "rendered_check": true,
+  "md_path": "content/designs/readme-xyangzhou-worldleague.md",
+  "issues": "Two text links to xyangzhou.github.io/WorldHarness return 404 while the badge goes to the live repository, and the Show-Harness-Explore acknowledgement link also returns 404. The contents list writes '📖 Citation' for a '📚 Citation' heading and leaves out Updates and Highlights. task-construction.png is 3900px and 4.45 MB for an 805px slot. One Evaluation command is wider than its code block.",
+  "selection": {
+   "pool": "suggestion",
+   "rank": null,
+   "why": "Added on the maintainer's suggestion together with the paper's project page, rather than through the design rounds. It is a benchmark README that opens on a serif wordmark whose ring and gold L carry the three track colors, with the subtitle inside the same h1 and a demo video held to 698px by a one-cell table. Below the video a quoted name card introduces fifteen emoji sections between rules, with explicit anchors, two Markdown tables and numbered h3 steps."
   }
  },
  {
