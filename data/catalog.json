@@ -4520,6 +4520,97 @@
   }
  },
  {
+  "slug": "omnijev-2026-onejev",
+  "url": "https://omnijev.github.io/OneJev/",
+  "kind": "project",
+  "title": "OneJev: a Multimodal System One Decision Model",
+  "venue": "OmniJev 2026 (model release)",
+  "year": 2026,
+  "person": "OmniJev",
+  "field": "multimodal decision model",
+  "mood": "An old home computer booted on dot-grid paper, with a fat pixel wordmark casting a red-orange shadow, a watching pixel eye, and a peach desktop of little windows that keep ticking, dithering and counting while you read.",
+  "theme": "light",
+  "template": "None stated; hand-written static site on the gh-pages branch (index.html, omni.css, omni.js reading data/results.json and data/showcase.json)",
+  "fonts": [
+   "Press Start 2P",
+   "Departure Mono",
+   "Fusion Pixel"
+  ],
+  "palette": [
+   {
+    "name": "Ink",
+    "hex": "#1e1e1e",
+    "role": "nav bar, all text, 2px borders, hard 4px shadows, table headers, code blocks, footer"
+   },
+   {
+    "name": "Paper",
+    "hex": "#fefefe",
+    "role": "page under the dot grid, window bodies, text on red-orange and ink"
+   },
+   {
+    "name": "Accent",
+    "hex": "#f83800",
+    "role": "window title bars, primary buttons, nav rule, heading shadows and > prompts, best cells"
+   },
+   {
+    "name": "Accent 2",
+    "hex": "#f87858",
+    "role": "hover fills, eye pupil, code comments, light bars"
+   },
+   {
+    "name": "Peach",
+    "hex": "#f0d0b0",
+    "role": "onejev.os desktop, code chips, highlights, runner-up cells"
+   },
+   {
+    "name": "Rule Grey",
+    "hex": "#c4c4c4",
+    "role": "dashed table rules, dotted tracks, comparison bars"
+   },
+   {
+    "name": "Dot",
+    "hex": "#dcdcdc",
+    "role": "2px dot every 12px on the page"
+   },
+   {
+    "name": "Pink Dot",
+    "hex": "#f4a484",
+    "role": "dot grid on the desktop"
+   },
+   {
+    "name": "Muted",
+    "hex": "#6b6b6b",
+    "role": "n/a cells, step notes, baseline marker outlines"
+   }
+  ],
+  "modules": [
+   "fixed pixel navbar with language toggle",
+   "pixel eye mascot",
+   "pixel wordmark with offset shadow",
+   "typed subtitle",
+   "readme and news windows",
+   "live onejev.os desktop with widgets",
+   "captioned cards",
+   "live decision windows",
+   "speed race terminals",
+   "tabbed demo desks",
+   "calibration chart",
+   "results tables",
+   "code windows",
+   "API and training docs",
+   "footer"
+  ],
+  "layout": "A 1176px column on dotted paper: fixed black nav, eye plus wordmark banner, two desktop windows side by side, an 820px full-width peach desktop, then big Press Start 2P headings alternating with hard-shadowed windows, desks and tables down to a black footer.",
+  "rendered_check": true,
+  "md_path": "content/designs/omnijev-2026-onejev.md",
+  "issues": "White 17px text on #f83800 reaches 3.75:1 (under 4.5:1) on every window title bar, primary button, Weights button, card label and best table cell, and #f83800 text on white is also 3.75:1. The results note calls the best cell magenta and the runner-up pale pink, but they render #f83800 red-orange and #f0d0b0 peach.",
+  "selection": {
+   "pool": "suggestion",
+   "rank": null,
+   "why": "Added on the maintainer's suggestion rather than through the design rounds. As a model release with no paper or venue, it sits outside the venue rules and was not judged in the rounds. It commits fully to an 8-bit desktop, with no radius anywhere, 2px ink borders with solid offset shadows, file-name window titles, a single red-orange accent with peach, and a live onejev.os desktop whose widgets keep moving in stepped timing."
+  }
+ },
+ {
   "slug": "iclr-2026-pa3ff",
   "url": "https://pa3ff.github.io/",
   "kind": "project",
@@ -13946,6 +14037,87 @@
    "pool": "suggestion",
    "rank": null,
    "why": "Added on the maintainer's suggestion together with the paper's project page, rather than through the design rounds. It is a benchmark README that opens on a serif wordmark whose ring and gold L carry the three track colors, with the subtitle inside the same h1 and a demo video held to 698px by a one-cell table. Below the video a quoted name card introduces fifteen emoji sections between rules, with explicit anchors, two Markdown tables and numbered h3 steps."
+  }
+ },
+ {
+  "slug": "readme-omnijev-onejev",
+  "url": "https://github.com/OmniJev/OneJev",
+  "kind": "readme",
+  "title": "OmniJev/OneJev",
+  "venue": "OmniJev 2026 (model release)",
+  "year": 2026,
+  "person": "OmniJev",
+  "field": "multimodal decision model",
+  "mood": "A model's arcade cabinet, with a pixel-art marquee in black and signal red, a seven-language switch and two rows of square brand tags, then a run of dotted-grid scoreboards that do the boasting before the commands take over.",
+  "theme": "both",
+  "template": "No h1: a full-width pixel-art banner SVG (wordmark, red 1.6 chip, three monospace lines on a dot grid) in a <picture> dark/light pair, a centred seven-language line with English bold, two centred rows of five flat-square brand badges with logos, then a two-line plain intro",
+  "fonts": [
+   "GitHub system stack"
+  ],
+  "palette": [
+   {
+    "name": "Signal red",
+    "hex": "#f83800",
+    "role": "banner version chip, OneJev bars and highlight rows in every chart, Demo badge message"
+   },
+   {
+    "name": "Salmon",
+    "hex": "#f87858",
+    "role": "10-question bars in the speed chart, main red in the dark chart set"
+   },
+   {
+    "name": "Ink",
+    "hex": "#1e1e1e",
+    "role": "banner wordmark, chart text and leaderboard header bars; dark-set background"
+   },
+   {
+    "name": "Dot grid",
+    "hex": "#dcdcdc",
+    "role": "dot grid behind banner and charts"
+   },
+   {
+    "name": "Comparison grey",
+    "hex": "#c4c4c4",
+    "role": "earlier-version and baseline bars"
+   },
+   {
+    "name": "Label grey",
+    "hex": "#555555",
+    "role": "shields.io badge labels"
+   },
+   {
+    "name": "Hugging Face yellow",
+    "hex": "#ffd21e",
+    "role": "Hugging Face and Transformers badge messages"
+   },
+   {
+    "name": "ModelScope violet",
+    "hex": "#624aff",
+    "role": "ModelScope badge message"
+   },
+   {
+    "name": "Link blue",
+    "hex": "#0969da",
+    "role": "language links and body links"
+   }
+  ],
+  "modules": [
+   "Badges",
+   "News",
+   "Install",
+   "Code",
+   "Dataset",
+   "Demo",
+   "BibTeX"
+  ],
+  "layout": "A banner plate, a language line, two badge rows and a short intro lead into ten plain h2 sections, where a dated News list is followed by three sections of full-width light/dark chart plates, then Quick start with h3 options and bash blocks, Training, Friendly Links, a one-link License, a pair of half-width star and download charts and a bare bibtex block with no footer.",
+  "rendered_check": true,
+  "md_path": "content/designs/readme-omnijev-onejev.md",
+  "issues": "Quick start promises 'the Python example below' but the example is a bash curl heredoc. The intro lists 0.8B to 27B and the banner says 1.6 while the top News item announces 1.7g-31B. The star and download charts have no dark source. The light chart SVGs weigh about 5.2 MB because every dot and glyph is a separate path, so chart text is not selectable.",
+  "selection": {
+   "pool": "suggestion",
+   "rank": null,
+   "why": "Added on the maintainer's suggestion together with the project page, rather than through the design rounds. It is a model-release README with no h1, opened by a pixel-art banner and carried by chart plates in the same black, grey and signal-red pixel style, each switched to a dark twin with <picture> and described number by number in its alt text. A seven-language line links translations that ship their own localized charts, and two rows of square brand badges sit under the banner."
   }
  },
  {

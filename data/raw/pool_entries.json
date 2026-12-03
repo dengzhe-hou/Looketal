@@ -8279,5 +8279,19 @@
   "slug": "arxiv-2026-worldleague",
   "existing": false,
   "suggested": true
+ },
+ {
+  "url": "https://omnijev.github.io/OneJev/",
+  "kind": "project",
+  "title": "OneJev: a Multimodal System One Decision Model",
+  "venue": "OmniJev 2026 (model release)",
+  "year": 2026,
+  "person": "OmniJev",
+  "field": "multimodal decision model",
+  "arxiv_id": null,
+  "selection_reason": "suggested by the maintainer on 2026-12-03; model release by the OmniJev organization with no paper or venue, so outside the venue rules; added directly as a maintainer-suggested entry",
+  "slug": "omnijev-2026-onejev",
+  "existing": false,
+  "suggested": true
  }
 ]
